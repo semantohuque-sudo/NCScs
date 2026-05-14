@@ -1,0 +1,113 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaCore Science Club</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: #0a0f1c;
+        color: white;
+        text-align: center;
+    }
+
+    header {
+        padding: 30px;
+        font-size: 32px;
+        font-weight: bold;
+        background: linear-gradient(90deg, #00f0ff, #00ff88);
+        -webkit-background-clip: text;
+        color: transparent;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 60px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 250px;
+        padding: 30px;
+        background: #121a2b;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: 0.4s;
+        box-shadow: 0 0 20px rgba(0,255,255,0.1);
+    }
+
+    .card:hover {
+        transform: translateY(-10px) scale(1.05);
+        box-shadow: 0 0 30px rgba(0,255,255,0.5);
+    }
+
+    .title {
+        font-size: 22px;
+        margin-bottom: 10px;
+        color: #00f0ff;
+    }
+
+    .content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+        font-size: 15px;
+        color: #ccc;
+    }
+
+    .card.active .content {
+        max-height: 200px;
+        margin-top: 10px;
+    }
+
+    footer {
+        margin-top: 80px;
+        font-size: 14px;
+        color: #777;
+    }
+</style>
+</head>
+
+<body>
+
+<header>🚀 NovaCore Science Club</header>
+
+<div class="container">
+
+    <!-- Description -->
+    <div class="card" onclick="toggleCard(this)">
+        <div class="title">📘 Description</div>
+        <div class="content">
+            NovaCore Science Club is a hub of innovation where students explore science through real projects.
+            From renewable energy to robotics, we turn ideas into reality and build the future.
+        </div>
+    </div>
+
+    <!-- Target -->
+    <div class="card" onclick="toggleCard(this)">
+        <div class="title">🎯 Targets</div>
+        <div class="content">
+            • Build real science models (solar, wind, dam systems)<br>
+            • Participate in science fairs & competitions<br>
+            • Learn coding, electronics, and innovation<br>
+            • Create impactful projects for the future
+        </div>
+    </div>
+
+</div>
+
+<footer>© 2026 NovaCore Science Club</footer>
+
+<script>
+function toggleCard(card) {
+    card.classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
